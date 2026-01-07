@@ -1,0 +1,105 @@
+long_name,short_name
+Naphthalene,pah1
+Acenapthene,pah2
+Acenapthylene,pah3
+Fluorene,pah4
+phenanthrene,pah5
+Anthracene,pah6
+Fluoranthene,pah7
+Pyrene,pah8
+Benz[a]anthracene,pah9
+Chrysene,pah10
+Benzo[a]pyrene,pah11
+Benzo[b]fluoranthene,pah12
+Benzo[k]fluoranthene,pah13
+"Indeno[1,2,3-c,d]pyrene",pah14
+"Dibenzo[a,h]anthracene",pah15
+"Benzo[g,h,i]perylene",pah16
+1-Methylnaphthalene ,apah1
+2-Methylnaphthalene ,apah2
+C2 Naphthalene ,apah3
+C3-Nap total ,apah4
+C4-Nap total ,apah5
+C1 Fluorene,apah6
+C2 Fluorene,apah7
+C3 Fluorene,apah8
+C4 Fluorene,apah9
+"1,7-Dimethylphenanthrene ",apah10
+"1,8-Dimethylphenanthrene ",apah11
+1-Methylphenanthrene ,apah12
+"2,6-Dimethylphenanthrene ",apah13
+2-Methylphenanthrene ,apah14
+"3,6-Dimethylphenanthrene ",apah15
+3-Methylphenanthrene ,apah16
+9/4-Methylphenanthrene ,apah17
+C2 phenanthrene ,apah18
+C3-phenanthrene total ,apah19
+C4-phenanthrene total ,apah20
+C1 Pyrene,apah21
+C2 Pyrene,apah22
+C3 Pyrene,apah23
+C4 Pyrene,apah24
+C1 Benzo[a]pyrene,apah25
+C2 Benzo[a]pyrene,apah26
+C1 Chrysene ,apah27
+C2 Chrysene ,apah28
+C3-Chr total ,apah29
+C4-Chr total ,apah30
+Retene ,apah31
+"1,2-BNT ",apah32
+"2,3-BNT ",apah33
+Quinoline ,panh1
+Isoquinoline ,panh2
+Indole ,panh3
+2-Methylquinoline ,panh4
+3-Methylisoquinoline ,panh5
+"2,5-Dimethyl-1-phenanthrenenylpyrrole ",panh6
+4-phenylpyridine ,panh7
+"2,3-Dimethylindole ",panh8
+Benzo[h]quinoline ,panh9
+Tetrahydrocarbazole ,panh10
+Acridine ,panh11
+9-Methylcarbazole ,panh12
+Carbazole ,panh13
+3-Methylbenzo[f]quinoline ,panh14
+2-Methylacridine ,panh15
+"3,6-Dimethylcarbazole ",panh16
+3-Tert-butyl-9H-carbazole ,panh17
+9-phenanthrenenylcarbazole ,panh18
+Benz[c]acridine ,panh19
+11H-Benzo[a]carbazole ,panh20
+"Dibenz[c,h]acridine ",panh21
+"13H-Dibenzo[a,i]carbazole ",panh22
+2-Chloroquinoline ,panh23
+2-Bromoquinoline ,panh24
+5-Chloroindole ,panh25
+3-Bromoisoquinoline ,panh26
+5-Bromoindole ,panh27
+9-Chloroacridine ,panh28
+9-Bromoacridine ,panh29
+"3,6-Dichlorocarbazole",panh30
+"3,6-Dibromocarbazole",panh31
+4-MethylBT ,pash1
+"2,3-DimethylBT ",pash2
+"2,3,4-TrimethylBT ",pash3
+Dibenzothiophene,pash4
+4-MethylDBT ,pash5
+"2,4-DimethylDBT ",pash6
+"2,4,7-TrimethylDBT ",pash7
+"7,8,9,10-Tetrahydrobenzo[b]naphtho[2,3-d]T ",pash8
+"6-Methylbenzo [b]naphtho[2,1-d]T ",pash9
+C1 DBT,pash10
+C2 DBT,pash11
+C3 DBT,pash12
+C4 DBT,pash13
+"2,3-DibromoT ",pash14
+5-ChloroBT ,pash15
+2-BromoBT ,pash16
+"2,3-DichloroBT ",pash17
+"2,3-DibromoBT ",pash18
+2-BromoDBT ,pash19
+"2,8-DibromoDBT ",pash20
+Dibenzofuran,paoh1
+2-MethylDBF ,paoh2
+"Benzo[b]naphtho[2,3-d]furan ",paoh3
+"Dinaphtho[1,2-b;1',2'-d]furan ",paoh4
